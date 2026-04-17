@@ -1,0 +1,4 @@
+body{font-family:Arial;margin:0}
+.login-body{display:flex;justify-content:center;align-items:center;height:100vh}
+.login-container{background:#fff;padding:20px;border-radius:8px}
+button{padding:10px;cursor:pointer}
